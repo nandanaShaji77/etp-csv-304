@@ -9,6 +9,6 @@ jobs:
     steps: 
       - uses: actions/checkout@v4
       - run: |
-         echo "Building page"
+         echo 'Building page'
          if always()
-         echo "Successful Build"
+         echo 'Successful Build'
