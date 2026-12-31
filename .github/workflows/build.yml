@@ -1,0 +1,13 @@
+name: Build Page
+on:
+  push:
+    branches: [main]
+
+jobs:
+  build: 
+    runs-on: ubuntu-latest
+    steps: 
+      - uses: build.sh
+      - run: echo "Building page"
+        if always()
+        run: echo "Successful Build"
