@@ -8,6 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps: 
       - uses: build.sh
-      - run: echo "Building page"
-        run: if always()
-        run: echo "Successful Build"
+      - runs: |
+         echo "Building page"
+         if always()
+         echo "Successful Build"
